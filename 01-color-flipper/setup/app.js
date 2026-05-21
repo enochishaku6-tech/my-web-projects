@@ -3,7 +3,7 @@
 const btn = document.getElementById('btn');
 const color = document.querySelector('.color');
 
-btn.addEventListener('click', () => {
+btn.addEventListener('onmouseenterS', () => {
    /* 
    let r = Math.random()* 255;
    let g = Math.random()* 255;

@@ -36,4 +36,53 @@ const reviews = [
     text:
       "Edison bulb put a bird on it humblebrag, marfa pok pok heirloom fashion axe cray stumptown venmo actually seitan. VHS farm-to-table schlitz, edison bulb pop-up 3 wolf moon tote bag street art shabby chic. ",
   },
+
+  {
+    id: 5,
+    name:"Laptop",
+    job: 'wallpaper',
+    img: "https://res.cloudinary.com/diqqf3eq2/image/upload/v1586883423/person-4_t9nxjt.jpg",
+    text: "Lorem ipsum dolor sit amet consectetur adipisicing  asperiores debitis incidunt, eius earum ipsam cupiditate libero"
+  },
 ];
+
+let currentItem = 0;
+
+const name = document.getElementById("author");
+const job = document.getElementById("job");
+const img = document.getElementById("person-img");
+const info = document.getElementById("info");
+
+function showPerson(index) {
+  const item = reviews[index];
+  name.textContent = item.name;
+  job.textContent = item.job; 
+  img.src = item.img;
+  info.textContent = item.text;
+}
+
+// initial load
+showPerson(currentItem);
+
+// next button
+document.querySelector(".next-btn").addEventListener("click", () => {
+  currentItem++;
+  if (currentItem > reviews.length - 1) {
+    currentItem = 0;
+  }
+  showPerson(currentItem);
+});
+
+// prev button
+document.querySelector(".prev-btn").addEventListener("click", () => {
+  currentItem--;
+  if (currentItem < 0) {
+    currentItem = reviews.length - 1;
+  }
+  showPerson(currentItem);
+});
+
+document.querySelector(".random-btn").addEventListener("click", () => {
+  const randomNumber = Math.floor(Math.random() * reviews.length);
+  showPerson(randomNumber);
+});
