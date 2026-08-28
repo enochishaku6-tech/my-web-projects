@@ -231,7 +231,7 @@ Questions
   margin-bottom: 0;
 }
 /* hide text */
-/* .question-text {
+.question-text {
   display: none;
 }
 .show-text .question-text {
@@ -245,4 +245,79 @@ Questions
 }
 .show-text .plus-icon {
   display: none;
-} */
+}
+
+/* Temperature */
+h1{
+  color: hsl(194, 94%, 25%);
+}
+form{
+  background-color: aliceblue;
+  text-align: center;
+  max-width: 350px;
+  margin: auto;
+  padding:25px;
+  border-radius:10px;
+  box-shadow: 5px 5px 15px hsla(0, 0%, 0%, 0.3);
+}
+
+
+#textbox{
+  width: 50%;
+  text-align: center;
+  font-size: 2em;
+  border: 2px solid hsla(0, 0%, 0%, 0.8);
+  border-radius: 4px;
+  margin-bottom: 15px;
+}
+
+.convert{
+  font-size: 1.2rem;
+  padding: 5px;
+  border-radius: 5px;
+  background-color: hsl(0, 100%, 58%);
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin:10px 0;
+}
+.convert:hover{
+  background-color: hsl(0, 100%, 48%);
+}
+
+label{
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+#result{
+  font-size: 1.7em;
+  font-weight: bold;
+}
+
+#mybox{
+  margin: auto;
+  margin-top: 2rem;
+  background-color: lightblue;
+  text-align: center;
+  height: 200px;
+  width: 200px;
+  font-size: 7rem;
+  box-shadow: 3px 5px 5px 7px hsla(0, 0%, 27%, 0.474);
+  border-radius: 5px;
+  position: relative;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mybtn{
+  background-color: #49a6e9;
+  padding: 10px 15px;
+  font-size: 3rem;
+  font-weight: bold;
+  margin-left: 2rem;
+}
+.mybtn:hover{
+  background-color: #0575febe;
+}

@@ -27,5 +27,10 @@ const navToggle = document.getElementById("navToggle");
 const navLinks = document.querySelector(".nav-links");
 
 navToggle.addEventListener("click", () => {
-   navLinks.classList.toggle("show");
+   if (navLinks.style.maxHeight) {
+      navLinks.style.maxHeight = null;
+   } else {
+      navLinks.style.maxHeight = navLinks.scrollHeight + "px";
+   }
+
 });

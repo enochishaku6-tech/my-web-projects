@@ -46,43 +46,58 @@ const reviews = [
   },
 ];
 
-let currentItem = 0;
-
+// select items
 const name = document.getElementById("author");
 const job = document.getElementById("job");
 const img = document.getElementById("person-img");
 const info = document.getElementById("info");
 
-function showPerson(index) {
-  const item = reviews[index];
-  name.textContent = item.name;
-  job.textContent = item.job; 
+
+const prevBtn = document.querySelector(".prev-btn")
+const nextBtn = document.querySelector(".next-btn")
+const randomBtn = document.querySelector(".random-btn")
+
+// set starting item
+let currentItem = 0;
+
+// load intial item
+window.addEventListener("DOMContentLoaded", function() {
+  showPerson()
+
+  console.log("shake me Enoch😎😎")
+});
+
+// show person based on item
+
+function showPerson() {
+  const item = reviews[currentItem];
   img.src = item.img;
+  author.textContent = item.name;
+  job.textContent = item.job;
   info.textContent = item.text;
-}
-
-// initial load
-showPerson(currentItem);
-
-// next button
-document.querySelector(".next-btn").addEventListener("click", () => {
+};
+//show next person
+nextBtn.addEventListener("click", () =>{
   currentItem++;
-  if (currentItem > reviews.length - 1) {
+  if(currentItem > reviews.length -1){
     currentItem = 0;
   }
-  showPerson(currentItem);
-});
+  showPerson()
+}) 
 
-// prev button
-document.querySelector(".prev-btn").addEventListener("click", () => {
+// show previous person
+prevBtn.addEventListener("click", () =>{
   currentItem--;
-  if (currentItem < 0) {
-    currentItem = reviews.length - 1;
+  if(currentItem < 0) {
+    currentItem = reviews.length -1
   }
-  showPerson(currentItem);
-});
+  showPerson()
+})
 
-document.querySelector(".random-btn").addEventListener("click", () => {
-  const randomNumber = Math.floor(Math.random() * reviews.length);
-  showPerson(randomNumber);
+// just generate random person
+randomBtn.addEventListener("click",() => {
+  const randomNumber = Math.floor(Math.random() * reviews.length)
+
+  currentItem = randomNumber;
+  showPerson()
 });

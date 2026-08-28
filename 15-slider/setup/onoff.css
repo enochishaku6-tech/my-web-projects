@@ -1,0 +1,132 @@
+body{
+   height: 100vh;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   background-color: skyblue  ;
+
+}
+/* the switch - arounthe slide */
+.switch{
+   font-size: 17px;
+   position: relative;
+   display: inline-block;
+   width: 5em;
+   height: 2.5em;
+   user-select: none;
+}
+/* Hide defult Html checkbox */
+.switch .cb{
+   opacity: 0;
+   width: 0;
+   height: 0;
+}
+/* The slider */
+.toggle{
+   position: absolute;
+   cursor: pointer;
+   width: 100%;
+   height: 100%;
+   background-color: grey;
+   border-radius: 0.1em;
+   transition: 0.4s;
+   text-transform: uppercase;
+   font-weight: 700;
+   overflow: hidden;
+   box-shadow: -0.3em 0 0 0 gray,
+   gray,
+       0.3em 0 0 0 gray,
+       0.3em 0 0 0 gray;
+}
+.toggle>.left{
+   position: absolute;
+   display: flex;
+   width: 50%;
+   height: 88%;
+   background-color: aliceblue;
+   color: gray;
+   left: 0;
+   bottom: 0;
+   align-items: center;
+   justify-content: center;
+   transform-origin: right;
+   transform: rotateX(10deg);
+   transform-style: preserve-3d;
+   transition: all 150ms;
+}
+.left::before{
+   position: absolute;
+   content: "";
+   width: 100%;
+   height: 100%;
+   background-color: aliceblue;
+   transform-origin: center left;
+   transform: rotateY(90deg);
+
+}
+.left::after{
+   position: absolute;
+   content: "";
+   width: 100%;
+   height: 100%;
+   background-color: aliceblue;
+   transform-origin: center left;
+   transform: rotateX(90deg);
+}
+
+.toggle>.right{
+   position: absolute;
+   display: flex;
+   width: 50%;
+   height: 88%;
+   background-color: antiquewhite;
+   color: aliceblue;
+   right: 1px;
+   bottom: 0;
+   align-items: center;
+   justify-content: center;
+   transform-origin: left;
+   transform: rotateX(10deg) rotateY(-45deg);
+   transform-style: preserve-3d;
+   transform: all 150ms;
+}
+
+.right::before{
+   position: absolute;
+   content: "";
+   width: 100%;
+   height: 100%;
+   background-color: aliceblue;
+   transform-origin: center right;
+   transform: rotateY(-90deg);
+}
+.right::after{
+   position: absolute;
+   content: "";
+   width: 100%;
+   height: 100%;
+   background-color: gray;
+   transform-origin: center bottom;
+   transform: rotateX(90deg);
+}
+.switch input:checked+.toggle>.left{
+   transform: rotateX(10deg) rotateY(45deg);
+   color: aliceblue;
+}
+.switch input:checked+.toggle>.right{
+   transform: rotateX(10deg) rotateY(0deg);
+   color: blue;
+}
+
+div{
+   width: 400px;
+   height: 350px;
+   background-image: linear-gradient(180deg, plum,rgb(235, 135, 213));
+   border-top: 1px solid blue;
+   border-right: 1px solid red;
+   border-bottom: 1px solid yellow;
+   border-left: 1px solid pink;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}

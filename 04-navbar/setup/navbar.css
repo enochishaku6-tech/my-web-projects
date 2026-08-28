@@ -112,7 +112,7 @@ main p{
 @media screen and (max-width: 800px){
 
    .navbar{
-      padding: 1rem;
+      padding: 1rem 0;
       margin: auto;
    }
 
@@ -122,17 +122,13 @@ main p{
       align-items: flex-start;
    }
 
-   .nav-links{
-      display: none;
-      flex-direction: column;
-      width: 100%;
-      margin-top: 1rem;
-   }
 
-   .nav-links.show{
-      display: block;
-      padding: 0;
-      margin-left: 0;
+   .nav-links{
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.4s ease;
    }
 
     li{

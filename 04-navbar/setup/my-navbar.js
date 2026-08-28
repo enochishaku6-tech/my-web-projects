@@ -40,7 +40,7 @@ span.addEventListener("click", () => {
                   " class="delete-todo-btn">Delete</button>
                `;
                todoListHTML += html;
-            }
+            };
 
             document.querySelector(".js-todo-list")
             .innerHTML = todoListHTML;
@@ -49,7 +49,7 @@ span.addEventListener("click", () => {
          function addTodo() {
             const inputElelment = document.querySelector(".js-todo-name");
             const name = inputElelment.value;
-
+ 
             const dateInputElement = document.querySelector('.js-due-date');
             const dueDate = dateInputElement.value;
 

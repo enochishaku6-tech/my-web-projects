@@ -3,16 +3,16 @@
 const btn = document.getElementById('btn');
 const color = document.querySelector('.color');
 
-btn.addEventListener('onmouseenterS', () => {
-   /* 
-   let r = Math.random()* 255;
-   let g = Math.random()* 255;
-   let b = Math.random()* 255; 
-    */
+btn.addEventListener('click', () => {
+   
+   let r = Math.floor(Math.random()* 255);
+   let g = Math.floor(Math.random()* 255);
+   let b = Math.floor(Math.random()* 255); 
+   
 
-   let r = getRandomNumber();
+   /* let r = getRandomNumber();
    let g = getRandomNumber();
-   let b = getRandomNumber();
+   let b = getRandomNumber(); */
 
    let rgb = `rgb(${r}, ${g}, ${b})`;
 
@@ -20,6 +20,6 @@ btn.addEventListener('onmouseenterS', () => {
    color.textContent = rgb;
 });
 
-function getRandomNumber() {
+/* function getRandomNumber() {
   return Math.floor(Math.random() * 255);
-}
+} */

@@ -73,7 +73,28 @@ const menu = [
   },
 ];
 
-const sectionCenter = document.querySelector(".section-center");
+const sectionCenter = document.querySelector(".section-center"); 
+const fillterBtns = document.querySelectorAll('.fillter-btn')
+
+
+fillterBtns.forEach((btn) => {
+  btn.addEventListener("click", (e) => {
+    const category = e.currentTarget.dataset.id;
+    const menuCategory = menu.filter((menuItem) => {
+
+      if(menuItem.category === category){
+        return menuItem
+      }
+      return menuItem
+    });
+
+    if(category === "all"){
+      displayMenuButtons(menu);
+    }else{
+      displayMenuButtons(menuCategory);
+    }
+  });
+});
 
 window.addEventListener("DOMContentLoaded", function () {
   let displayMenu = menu.map(function (item) {

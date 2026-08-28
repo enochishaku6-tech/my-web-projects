@@ -1,0 +1,155 @@
+body{
+   font-family: Arial, Helvetica, sans-serif;
+}
+nav{
+   display: flex;
+   justify-content: space-around;
+   align-items: center;
+   box-shadow: 5px 5px 5px rgb(100, 98, 98);
+   background-color: rgb(159, 223, 248);
+}
+
+p{
+   font-size: small;
+   font-weight: bold;
+}
+.svg{
+   display: none;
+}
+ul{
+   text-decoration: none;
+   list-style-type: none;
+   display: flex;
+   gap: 3rem;
+}
+
+a{
+      display: block;
+      padding: 1rem 0;
+      text-decoration: none;
+      font-size: 1rem;
+      font-weight: bold;
+      color: rgb(85, 85, 71);
+      
+   }
+
+   h2{
+      margin: 0;
+      padding: 1rem 0 1rem 1rem;
+      font-weight: bold;
+      font-size: 1.5rem;
+      color: rgba(224, 21, 214, 0.836);
+   }
+
+   .second{
+      cursor: pointer;
+   }
+
+   .list li a{
+      font-size: medium;
+      color: black;
+   }
+
+   .list li a:hover{
+      font-size: medium;
+      color: rgba(6, 84, 185, 0.747)
+   }
+@media  (max-width: 650px) {
+
+   body{
+      margin: auto;
+      padding:0 0.2rem;
+   }
+   
+   nav{
+      display: block;
+   }
+   h2{
+      margin: auto;
+      padding: 1rem 0 1rem 1rem;
+      font-weight: bold;
+      
+   }
+   .svg{
+      display: block;
+      position: absolute;
+      top: 1.5rem;
+      right: 2rem;
+      cursor: pointer;
+   }
+
+
+   .list {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.4s ease;
+   }
+
+
+   a{
+      display: block;
+      text-decoration: none;
+      margin: auto;
+      padding: 0.4rem;
+      font-size: 1rem;
+      font-weight: bold;
+      color: rgb(85, 85, 71);
+
+      
+   }
+   a:hover{
+      color: rgb(219, 125, 183);
+      transform: translate(8px, 0);
+      transition: all 0.3s linear;
+   }
+   .second{
+      display: none;
+   }
+   
+
+/* TODO LIST CSS */
+
+.todo-grid,
+.todo-input-grid{
+   display: grid;
+   grid-template-columns: 200px 150px 100px;
+   gap: 10px;
+   align-items: center;
+}
+
+.todo-input-grid{
+   margin-bottom: 10px;
+   align-items: stretch;
+}
+
+.name-input,
+.due-date{
+   font-size: 15px;
+   padding: 6px;
+}
+
+.add-todo{
+   background-color: hsl(120, 89%, 25%);
+   color: white;
+   font-size: 15px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   align-items: stretch;
+}
+
+.delete-todo-btn{
+   background-color: rgb(165, 42, 42);
+   color: wheat;
+   font-size: 15px;
+   border: none;
+   border-radius: 5px;
+   cursor: pointer;
+   padding: 10px;
+}
+
+.head{
+   font-size: 2em;
+}
