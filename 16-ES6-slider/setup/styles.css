@@ -246,3 +246,32 @@ h4 {
 }
 
 /* MORE CSS FOR JS */
+
+.slide-container {
+  position: relative;
+  height: 500px;
+  overflow: hidden;
+}
+
+.slide {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.slide.active {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.slide.next {
+  transform: translateX(100%);
+}
+
+.slide.last {
+  transform: translateX(-100%);
+}
+

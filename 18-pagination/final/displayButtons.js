@@ -12,3 +12,4 @@ ${pageIndex + 1}
 }
 
 export default displayButtons
+ 

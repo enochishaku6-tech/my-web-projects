@@ -1,0 +1,99 @@
+body{
+   background-color: grey;
+   display: flex;
+   justify-content: center;
+   flex-direction: column;
+   align-items: center;
+   min-height: 100vh;
+}
+
+h2{
+   font-size: 2rem;
+   font-weight: bold;
+   font-style: italic;
+}
+
+.container{
+   background-color: rgb(49, 49, 49);
+   min-height: 50vh;
+   width: 300px;
+   padding: 1rem;
+   border-radius: 1rem;
+}
+
+input{
+   background-color: rgb(92, 91, 89);
+   color: white;
+   text-align: end;
+   border: none;
+   width: 93%;
+   margin: 10px 0;
+   font-size: 2rem;
+   font-weight: bold;
+   padding: 10px 8px;
+   overflow: hidden;
+   border-radius: 10px;
+}
+
+.keys{
+   display: grid;
+   grid-template-columns: 1fr 1fr 1fr 1fr;
+   gap: 1rem;
+}
+.key{
+   
+   background-color: rgb(70, 70, 70);
+   color: azure;
+   font-size: 2rem;
+   font-weight: bold;
+   border-radius: 50%;
+   padding: 1rem;
+   border: none;
+   cursor: pointer;
+
+   box-shadow: 5px 5px 9px 5px rgb(32, 32, 32);
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.key:hover{
+   background-color: rgb(92, 91, 91);
+}
+.key:active{
+   background-color: rgb(61, 59, 59);
+}
+.operator{
+   width: 60px;
+   height: 60px;
+   background-color: rgb(207, 207, 27);
+}
+.operator:hover{
+   background-color: rgb(211, 211, 46);
+}
+.operator:active{
+   background-color: rgb(243, 243, 125);
+}
+.keyu,
+.keyd{
+   width: 60px;
+   height: 60px;
+   background-color: rgb(207, 207, 27);
+   color: azure;
+   font-size: 2rem;
+   font-weight: bold;
+   border-radius: 50%;
+   padding: 1rem;
+   border: none;
+   cursor: pointer;
+   box-sizing: border-box;
+
+
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+.keyu:active,
+.keyd:active{
+   background-color: rgb(243, 243, 125);
+}

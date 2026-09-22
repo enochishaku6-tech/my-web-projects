@@ -6,4 +6,4 @@ const fetchFollowers = async () => {
   return data
 }
 
-export default fetchFollowers
+export default fetchFollowers 
